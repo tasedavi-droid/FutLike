@@ -13,6 +13,7 @@ import 'package:go_router/go_router.dart';
 import '../ui/buscar/screens/buscar_screen.dart';
 import '../ui/entrada/screens/boas_vindas_screen.dart';
 import '../ui/galeria/screens/galeria_screen.dart';
+import '../ui/meu_dia/screens/registrar_sono_screen.dart';
 import '../ui/perfil/screens/distribuir_pontos_screen.dart';
 import 'routes.dart';
 
@@ -61,6 +62,10 @@ GoRouter criarRouter({String localInicial = Routes.inicio}) {
       GoRoute(
         path: Routes.distribuirPontos,
         builder: (context, state) => const DistribuirPontosScreen(),
+      ),
+      GoRoute(
+        path: Routes.registrarSono,
+        builder: (context, state) => const RegistrarSonoScreen(),
       ),
     ],
   );

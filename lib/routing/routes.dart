@@ -18,4 +18,5 @@ abstract final class Routes {
 
   // Telas fora das abas.
   static const distribuirPontos = '/distribuir-pontos';
+  static const registrarSono = '/registrar/sono';
 }
