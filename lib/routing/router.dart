@@ -10,6 +10,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../ui/entrada/screens/boas_vindas_screen.dart';
 import 'routes.dart';
 
 /// Router do app. Leia com `ref.watch(routerProvider)`.
@@ -26,9 +27,22 @@ GoRouter criarRouter({String localInicial = Routes.inicio}) {
     navigatorKey: GlobalKey<NavigatorState>(debugLabel: 'raiz'),
     initialLocation: localInicial,
     routes: [
-      // Rota inicial vazia: as telas ainda estão sendo prototipadas no Figma.
+      // Sem sessão, o app abre nas boas-vindas.
       GoRoute(
         path: Routes.inicio,
+        redirect: (context, state) => Routes.boasVindas,
+      ),
+      GoRoute(
+        path: Routes.boasVindas,
+        builder: (context, state) => const BoasVindasScreen(),
+      ),
+      // Onboarding e login: telas provisórias até as tarefas de cada uma.
+      GoRoute(
+        path: Routes.onboarding,
+        builder: (context, state) => const Scaffold(),
+      ),
+      GoRoute(
+        path: Routes.login,
         builder: (context, state) => const Scaffold(),
       ),
     ],

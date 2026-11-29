@@ -3,7 +3,12 @@ import 'package:futlike/routing/router.dart';
 import 'package:futlike/routing/routes.dart';
 
 void main() {
-  final caminhos = [Routes.inicio];
+  final caminhos = [
+    Routes.inicio,
+    Routes.boasVindas,
+    Routes.onboarding,
+    Routes.login,
+  ];
 
   for (final caminho in caminhos) {
     test('o caminho $caminho está registrado no router', () {
