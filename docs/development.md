@@ -57,7 +57,7 @@ Antes de abrir um PR, rode `format`, `analyze` e `test` e confirme que passam; o
 
 ## Rotas
 
-Hoje só existe a rota inicial (`/`), com uma tela vazia. A tabela abaixo é o **plano** de rotas para a direção escura; cada rota é registrada pela tarefa da tela.
+A raiz (`/`) redireciona para `/boas-vindas`. Já estão registradas: `/boas-vindas`, `/onboarding` e `/login` (essas duas com tela provisória vazia), `/galeria`, `/buscar` (rotas simples até o shell de abas), `/distribuir-pontos` e `/registrar/sono`. As demais da tabela são o **plano** da direção escura; cada rota é registrada pela tarefa da tela.
 
 | Caminho | Tela (Figma) | Barra inferior |
 | --- | --- | --- |

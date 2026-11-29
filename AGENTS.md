@@ -122,6 +122,12 @@ Se a tela precisa de um ícone que ainda não existe: exporte o SVG do Figma (co
 | `FutLikeIcon` (+ enum `FutLikeIcone`) | Todo ícone do app, numa cor só. |
 | `LogoFutLike` | Símbolo do FutLike (F com a tabela), componente "Logo FutLike (escuro)". |
 | `MarcaFutLike` | Palavra "FUTLIKE" com a tagline "GESTÃO ESPORTIVA"; `escala` para outros tamanhos, `comTagline: false` na barra superior. |
+| `BotaoPrimario` | Botão principal em pílula com degradê neon; `icone`, `carregando` e `estiloRotulo` opcionais. Sem `onPressed` fica desabilitado. |
+| `BotaoTexto` | Botão só de texto com alvo de 48 dp ("Desfazer escolhas", "Excluir"). |
+| `CartaoSuperficie` | Cartão `escuro/superficie` com borda; `padding` e `raio` ajustáveis. |
+| `ChipOpcao` | Chip de filtro (selecionado em neon), com ícone opcional antes ou depois do rótulo. |
+| `BarraSuperiorAcao` | Barra das telas fora das abas: botão voltar/fechar de 48 dp e título em duas cores. |
+| `TituloDuasCores` | Título com a última parte em neon; `TituloDuasCores.ultimaPalavra` divide o texto sozinho. |
 
 Quando nenhum servir, **prefira criar o widget local**, em `lib/ui/<feature>/widgets/`. Ele só vai para `shared/` quando já for usado por mais de uma feature. Os componentes que o Figma já mostra em várias features (botões, campo, cartão, barra de navegação, carta do atleta) têm tarefas próprias e entram direto em `shared/`. Todo widget que entrar em `shared/` ganha uma linha nesta tabela e um export em `lib/ui/core/shared/widgets/widgets.dart`.
 
@@ -129,7 +135,7 @@ Quando nenhum servir, **prefira criar o widget local**, em `lib/ui/<feature>/wid
 
 - Os caminhos ficam em `Routes` (`lib/routing/routes.dart`). Navegue sempre com as constantes (`context.go(Routes.inicio)`), nunca com o texto do caminho.
 - As rotas são registradas em `lib/routing/router.dart`. O topo do arquivo tem o passo a passo para adicionar uma tela.
-- Por enquanto só existe a rota inicial (`/`), que mostra uma tela vazia. A lista de rotas planejadas para a direção escura está em `docs/development.md`.
+- A raiz (`/`) redireciona para as boas-vindas. As rotas já registradas e as planejadas estão em `docs/development.md`.
 - As quatro abas (Perfil, Meu Dia, Galeria, Buscar) ficam num `StatefulShellRoute` com a barra de navegação escura; o botão central Registrar (+) não é rota: abre a folha inferior de registro.
 - Todo caminho novo em `Routes` entra na lista de `test/routing/router_test.dart`.
 
