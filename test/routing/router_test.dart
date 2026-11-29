@@ -8,6 +8,7 @@ void main() {
     Routes.boasVindas,
     Routes.onboarding,
     Routes.login,
+    Routes.distribuirPontos,
   ];
 
   for (final caminho in caminhos) {
