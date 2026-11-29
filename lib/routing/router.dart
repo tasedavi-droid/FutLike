@@ -11,6 +11,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../ui/entrada/screens/boas_vindas_screen.dart';
+import '../ui/perfil/screens/distribuir_pontos_screen.dart';
 import 'routes.dart';
 
 /// Router do app. Leia com `ref.watch(routerProvider)`.
@@ -44,6 +45,10 @@ GoRouter criarRouter({String localInicial = Routes.inicio}) {
       GoRoute(
         path: Routes.login,
         builder: (context, state) => const Scaffold(),
+      ),
+      GoRoute(
+        path: Routes.distribuirPontos,
+        builder: (context, state) => const DistribuirPontosScreen(),
       ),
     ],
   );
