@@ -1,0 +1,17 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Simbolo FutLike" clip-path="url(#clip0_0_37)">
+<rect id="Placa" width="56" height="56" fill="#F4F7F2"/>
+<rect id="B2" x="16.383" y="15.4894" width="21.1489" height="11.617" fill="#1F7A3D"/>
+<rect id="B4" x="16.383" y="42" width="21.1489" height="12.5106" fill="#1F7A3D"/>
+<rect id="C1" x="39.0213" y="1.48936" width="15.4894" height="12.5106" fill="#1F7A3D"/>
+<rect id="C2" x="39.0213" y="15.4894" width="15.4894" height="11.617" fill="#1F7A3D"/>
+<rect id="C3" x="39.0213" y="28.5957" width="15.4894" height="11.9149" fill="#1F7A3D"/>
+<rect id="C4 destaque" x="39.0213" y="42" width="15.4894" height="12.5106" fill="#FFD21F"/>
+<path id="Letra F" d="M37.5323 14.0001H14.8937V28.5958H37.5323V40.5108H14.8937V54.5108H1.48936V1.48936H37.5323V14.0001Z" fill="#14213D"/>
+</g>
+<defs>
+<clipPath id="clip0_0_37">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+</defs>
+</svg>
