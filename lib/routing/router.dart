@@ -10,6 +10,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../ui/buscar/screens/buscar_screen.dart';
 import '../ui/entrada/screens/boas_vindas_screen.dart';
 import '../ui/galeria/screens/galeria_screen.dart';
 import '../ui/perfil/screens/distribuir_pontos_screen.dart';
@@ -52,6 +53,10 @@ GoRouter criarRouter({String localInicial = Routes.inicio}) {
       GoRoute(
         path: Routes.galeria,
         builder: (context, state) => const GaleriaScreen(),
+      ),
+      GoRoute(
+        path: Routes.buscar,
+        builder: (context, state) => const BuscarScreen(),
       ),
       GoRoute(
         path: Routes.distribuirPontos,

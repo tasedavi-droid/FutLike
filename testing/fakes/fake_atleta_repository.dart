@@ -1,5 +1,6 @@
 import 'package:futlike/data/models/atleta.dart';
 import 'package:futlike/data/models/atributo.dart';
+import 'package:futlike/data/models/clube.dart';
 import 'package:futlike/data/repositories/atleta_repository.dart';
 import 'package:futlike/data/repositories/memoria/dados_exemplo.dart';
 
@@ -74,9 +75,16 @@ class FakeAtletaRepository implements AtletaRepository {
           (a) =>
               a.nomeCompleto.toLowerCase().contains(termo.toLowerCase()) &&
               (posicao == null || a.posicao == posicao) &&
-              (categoria == null || a.categoria == categoria),
+              (categoria == null || a.categoria == categoria) &&
+              (clubeId == null || a.clube?.id == clubeId),
         )
         .toList();
+  }
+
+  @override
+  Future<List<Clube>> clubes() async {
+    _talvezFalhar();
+    return [for (final atleta in atletas) ?atleta.clube];
   }
 
   @override

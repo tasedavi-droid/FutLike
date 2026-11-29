@@ -14,6 +14,7 @@ abstract final class Routes {
 
   // Abas.
   static const galeria = '/galeria';
+  static const buscar = '/buscar';
 
   // Telas fora das abas.
   static const distribuirPontos = '/distribuir-pontos';
