@@ -46,6 +46,10 @@ abstract final class FutLikeDarkColors {
   /// Borda do cartão de vidro (login): `escuro/texto` com 12% de opacidade.
   static const bordaVidro = Color(0x1FF2F5F7);
 
+  /// Véu sobre a miniatura de um item privado da galeria: `escuro/fundo`
+  /// com 45% de opacidade.
+  static const veuPrivado = Color(0x730A1016);
+
   /// Degradê do botão primário, da esquerda para a direita.
   static const gradienteNeon = LinearGradient(
     colors: [Color(0xFFA6F03A), Color(0xFF5FC21E)],
