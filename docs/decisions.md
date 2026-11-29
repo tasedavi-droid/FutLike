@@ -144,7 +144,11 @@ As três são OFL; a licença da Barlow Condensed está em `assets/fonts/OFL-Bar
 
 **Ícones e marca:** o widget `FutLikeIcon` (enum `FutLikeIcone`) e os widgets `LogoFutLike` e `MarcaFutLike` entram em `shared/widgets/`, porque já são usados por mais de uma feature (Entrada e Perfil; o ícone por todas). Os ícones da barra escura têm o mesmo desenho dos SVGs que já existiam; entraram só `mais_opcoes.svg`, `chevron.svg` e o logo `assets/images/logo_futlike_escuro.svg`.
 
-**Tema por clube:** na direção escura a cor de ação é sempre o neon; o app não muda de cor por clube. O clube aparece no escudo e no nome.
+**Tema por clube:** na direção escura a cor de ação é sempre o neon; o app não muda de cor por clube. O clube aparece no escudo e no nome. Na busca (E8), o quadrado com o número da camisa usa a `cor/marca` do clube (verde, azul ou vinho), lida de `FutLikeClubTheme`.
+
+## 2026-11-29 — Galeria de cada usuário
+**Decisão:** cada atleta vê e gerencia só a própria galeria e escolhe a visibilidade de cada item (privado ou público). O repositório busca os itens pelo atleta logado; não existe galeria compartilhada. Itens públicos aparecem no perfil público e na busca.
+**Motivo:** pedido do cliente: "a galeria vai depender de cada usuário".
 
 ## 2026-11-29 — Navegação inferior com Registrar (+)
 **Decisão:** a barra de navegação escura tem cinco posições: Perfil, Meu Dia, **Registrar (+)**, Galeria, Buscar. As quatro abas ficam num `StatefulShellRoute`; o Registrar (+) não é aba nem rota: abre a folha inferior "Registrar" (E6) por cima da aba atual.
@@ -156,6 +160,9 @@ As três são OFL; a licença da Barlow Condensed está em `assets/fonts/OFL-Bar
 - ApplicationId/bundle ID definitivo.
 - Paleta completa de cores de clube (ver acima). Na direção escura a dúvida muda: falta definir se o escudo de cada clube tem cor própria (no Figma todos os escudos aparecem em verde) e de onde ela vem no cadastro (Cadastro 3b, paleta de cores).
 - Faixas de nível de cada categoria da carta (Base, Revelação, Destaque, Craque, Lenda): o Figma marca como "a definir".
-- Fluxos sem versão escura no Figma: Responsável (R1–R6) e Perfil público (visitante). Pedir ao design antes de implementar.
+- Fluxos sem versão escura no Figma: Responsável (R1–R6) e Perfil público (visitante). Pedir ao design antes de implementar. Até lá, tocar num atleta na busca não abre nada.
+- Regras de pontuação dos registros: o Figma só mostra os valores estimados de cada tela (sono: +6). `RegrasPontos` usa esses valores fixos até a regra ser definida.
+- Ícone de hábito do sono (D12): no Figma ele é um quadrado neon com a lua também em neon, então a lua não aparece. O app usa o SVG como está; confirmar com o design.
+- Envio de fotos e vídeos da galeria: precisa de um pacote para escolher mídia do aparelho (ex.: `image_picker`), que ainda não foi aprovado. O botão "Adicionar" avisa que o envio chega na próxima versão.
 - Botões grandes da entrada usam Archivo 700/18 sem espaçamento; o componente "Botão primário · ação" usa 700/17 com 4%. Confirmar com o design se são o mesmo botão (hoje são dois estilos: `botaoGrande` e `botao`).
 - ~~Nome do app~~: resolvido em 2026-11-11, o app e o projeto se chamam "FutLike". O Figma escreve "FUTLIKE" em caixa alta.
