@@ -11,6 +11,7 @@ void main() {
     Routes.galeria,
     Routes.buscar,
     Routes.distribuirPontos,
+    Routes.registrarSono,
   ];
 
   for (final caminho in caminhos) {
