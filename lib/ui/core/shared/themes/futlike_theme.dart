@@ -154,13 +154,44 @@ abstract final class FutLikeTheme {
       bottomSheetTheme: const BottomSheetThemeData(
         backgroundColor: FutLikeDarkColors.superficie,
         modalBackgroundColor: FutLikeDarkColors.superficie,
+        modalBarrierColor: FutLikeDarkColors.fundo,
         showDragHandle: true,
-        dragHandleColor: FutLikeDarkColors.borda,
+        dragHandleColor: FutLikeDarkColors.textoSuave,
+        dragHandleSize: Size(40, 4),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(
-            top: Radius.circular(FutLikeRadii.folha),
+            top: Radius.circular(FutLikeRadii.folhaInferior),
           ),
         ),
+      ),
+      switchTheme: SwitchThemeData(
+        thumbColor: WidgetStateProperty.resolveWith(
+          (estados) => estados.contains(WidgetState.selected)
+              ? FutLikeDarkColors.sobreNeon
+              : FutLikeDarkColors.textoSuave,
+        ),
+        trackColor: WidgetStateProperty.resolveWith(
+          (estados) => estados.contains(WidgetState.selected)
+              ? FutLikeDarkColors.neon
+              : FutLikeDarkColors.superficie2,
+        ),
+        trackOutlineColor: WidgetStateProperty.resolveWith(
+          (estados) => estados.contains(WidgetState.selected)
+              ? FutLikeDarkColors.neon
+              : FutLikeDarkColors.borda,
+        ),
+      ),
+      dialogTheme: const DialogThemeData(
+        backgroundColor: FutLikeDarkColors.superficie,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.all(Radius.circular(FutLikeRadii.folha)),
+        ),
+      ),
+      timePickerTheme: const TimePickerThemeData(
+        backgroundColor: FutLikeDarkColors.superficie,
+      ),
+      datePickerTheme: const DatePickerThemeData(
+        backgroundColor: FutLikeDarkColors.superficie,
       ),
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
