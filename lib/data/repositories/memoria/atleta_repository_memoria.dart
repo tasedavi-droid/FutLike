@@ -1,5 +1,6 @@
 import '../../models/atleta.dart';
 import '../../models/atributo.dart';
+import '../../models/clube.dart';
 import '../atleta_repository.dart';
 import 'dados_exemplo.dart';
 
@@ -66,6 +67,15 @@ class AtletaRepositoryMemoria implements AtletaRepository {
       final clube = _semAcento(atleta.clube?.nome.toLowerCase() ?? '');
       return nome.contains(busca) || clube.contains(busca);
     }).toList();
+  }
+
+  @override
+  Future<List<Clube>> clubes() async {
+    final porId = <String, Clube>{
+      for (final clube in _atletas.map((a) => a.clube).nonNulls)
+        clube.id: clube,
+    };
+    return porId.values.toList();
   }
 
   @override

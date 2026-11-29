@@ -9,6 +9,7 @@ void main() {
     Routes.onboarding,
     Routes.login,
     Routes.galeria,
+    Routes.buscar,
     Routes.distribuirPontos,
   ];
 

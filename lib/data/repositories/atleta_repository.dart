@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../models/atleta.dart';
 import '../models/atributo.dart';
+import '../models/clube.dart';
 import 'memoria/atleta_repository_memoria.dart';
 
 /// Dados do atleta logado e busca de outros atletas.
@@ -26,6 +27,9 @@ abstract interface class AtletaRepository {
     String? categoria,
     String? clubeId,
   });
+
+  /// Clubes que podem ser usados como filtro na busca.
+  Future<List<Clube>> clubes();
 
   /// Outros atletas do clube de [atletaId].
   Future<List<Atleta>> doMesmoClube(String atletaId);
