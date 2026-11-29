@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Símbolo do FutLike na splash (Figma: D01 - Splash, direção escura).
+     O símbolo de 100dp fica no centro de uma área de 288dp, o tamanho que o
+     Android 12+ espera para ícone de splash sem fundo; assim ele cabe no
+     círculo de 192dp que o sistema recorta. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <group android:translateX="94" android:translateY="94">
+        <path android:fillColor="@color/futlike_fundo" android:pathData="M22,2 H78 A20,20 0 0 1 98,22 V78 A20,20 0 0 1 78,98 H22 A20,20 0 0 1 2,78 V22 A20,20 0 0 1 22,2 Z" />
+        <path android:strokeColor="@color/futlike_neon" android:strokeWidth="4" android:pathData="M22,2 H78 A20,20 0 0 1 98,22 V78 A20,20 0 0 1 78,98 H22 A20,20 0 0 1 2,78 V22 A20,20 0 0 1 22,2 Z" />
+        <path android:fillColor="@color/futlike_neon" android:fillAlpha="0.72" android:pathData="M66,18 H82 A2,2 0 0 1 84,20 V30 A2,2 0 0 1 82,32 H66 A2,2 0 0 1 64,30 V20 A2,2 0 0 1 66,18 Z" />
+        <path android:fillColor="@color/futlike_neon" android:fillAlpha="0.58" android:pathData="M66,35 H82 A2,2 0 0 1 84,37 V47 A2,2 0 0 1 82,49 H66 A2,2 0 0 1 64,47 V37 A2,2 0 0 1 66,35 Z" />
+        <path android:fillColor="@color/futlike_neon" android:fillAlpha="0.45" android:pathData="M66,52 H82 A2,2 0 0 1 84,54 V64 A2,2 0 0 1 82,66 H66 A2,2 0 0 1 64,64 V54 A2,2 0 0 1 66,52 Z" />
+        <path android:fillColor="@color/futlike_neon" android:fillAlpha="1.0" android:pathData="M66,69 H82 A2,2 0 0 1 84,71 V81 A2,2 0 0 1 82,83 H66 A2,2 0 0 1 64,81 V71 A2,2 0 0 1 66,69 Z" />
+        <path android:fillColor="@color/futlike_neon" android:fillAlpha="0.45" android:pathData="M38,69 H59 A2,2 0 0 1 61,71 V81 A2,2 0 0 1 59,83 H38 A2,2 0 0 1 36,81 V71 A2,2 0 0 1 38,69 Z" />
+        <path android:fillColor="@color/futlike_texto" android:pathData="M59 18C60.1046 18 61 18.8954 61 20V30C61 31.1046 60.1046 32 59 32H34V44H52C53.1046 44 54 44.8954 54 46V55C54 56.1046 53.1046 57 52 57H34V81C34 82.1046 33.1046 83 32 83H20C18.8954 83 18 82.1046 18 81V20C18 18.8954 18.8954 18 20 18H59Z" />
+    </group>
+</vector>

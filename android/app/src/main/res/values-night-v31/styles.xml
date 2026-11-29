@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash do Android 12+ (API SplashScreen): fundo escuro e símbolo do
+         FutLike (Figma: D01). O app é sempre escuro, então o tema é o mesmo
+         com o modo escuro do sistema ligado ou desligado. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:windowSplashScreenBackground">@color/futlike_fundo</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_simbolo</item>
+    </style>
+    <!-- Tema da janela atrás da interface do Flutter. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/futlike_fundo</item>
+    </style>
+</resources>
