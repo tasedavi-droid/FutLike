@@ -24,6 +24,7 @@ flutter:
   assets:
     - assets/icons/
     - assets/images/
+    - assets/images/exemplos/
     - assets/fonts/OFL-Archivo.txt
     - assets/fonts/OFL-BigShoulders.txt
     - assets/fonts/OFL-BarlowCondensed.txt

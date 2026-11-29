@@ -11,6 +11,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../ui/entrada/screens/boas_vindas_screen.dart';
+import '../ui/galeria/screens/galeria_screen.dart';
 import '../ui/perfil/screens/distribuir_pontos_screen.dart';
 import 'routes.dart';
 
@@ -45,6 +46,12 @@ GoRouter criarRouter({String localInicial = Routes.inicio}) {
       GoRoute(
         path: Routes.login,
         builder: (context, state) => const Scaffold(),
+      ),
+      // Galeria e Buscar entram no shell de navegação (abas) na tarefa da
+      // barra de navegação; por enquanto são rotas simples.
+      GoRoute(
+        path: Routes.galeria,
+        builder: (context, state) => const GaleriaScreen(),
       ),
       GoRoute(
         path: Routes.distribuirPontos,

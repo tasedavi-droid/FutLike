@@ -12,6 +12,9 @@ abstract final class Routes {
   static const onboarding = '/onboarding';
   static const login = '/login';
 
+  // Abas.
+  static const galeria = '/galeria';
+
   // Telas fora das abas.
   static const distribuirPontos = '/distribuir-pontos';
 }

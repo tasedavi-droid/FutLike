@@ -75,7 +75,9 @@ class ChipOpcao extends StatelessWidget {
                     FutLikeIcon(
                       iconeFim!,
                       tamanho: FutLikeSizes.iconePequeno,
-                      cor: corTexto,
+                      cor: selecionado
+                          ? FutLikeDarkColors.sobreNeon
+                          : FutLikeDarkColors.textoSuave,
                     ),
                   ],
                 ],
