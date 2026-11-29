@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores da direção escura usadas antes do Flutter desenhar (splash). -->
+    <color name="futlike_fundo">#0A1016</color>
+    <color name="futlike_neon">#8BE22C</color>
+    <color name="futlike_texto">#F2F5F7</color>
+</resources>
