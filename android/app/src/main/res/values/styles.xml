@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema da janela enquanto o app abre (até o Android 11). O app é
+         sempre escuro, então o tema é o mesmo com o modo escuro do sistema
+         ligado ou desligado. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Tema da janela atrás da interface do Flutter. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/futlike_fundo</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash até o Android 11: fundo escuro com o símbolo no centro. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/futlike_fundo" />
+    <item android:drawable="@drawable/splash_simbolo" android:gravity="center" />
+</layer-list>
