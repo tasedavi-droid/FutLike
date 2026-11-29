@@ -1,0 +1,12 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Logo FutLike (escuro)">
+<rect x="2" y="2" width="96" height="96" rx="20" fill="#0A1016"/>
+<rect x="2" y="2" width="96" height="96" rx="20" stroke="#8BE22C" stroke-width="4"/>
+<rect id="Celula 1" x="64" y="18" width="20" height="14" rx="2" fill="#8BE22C"/>
+<rect id="Celula 2" x="64" y="35" width="20" height="14" rx="2" fill="#6CC320"/>
+<rect id="Celula 3" x="64" y="52" width="20" height="14" rx="2" fill="#3E9A1A"/>
+<rect id="Celula destaque" x="64" y="69" width="20" height="14" rx="2" fill="#F5D90A"/>
+<rect id="Celula base" x="36" y="69" width="25" height="14" rx="2" fill="#3E9A1A"/>
+<path id="Letra F" d="M59 18C60.1046 18 61 18.8954 61 20V30C61 31.1046 60.1046 32 59 32H34V44H52C53.1046 44 54 44.8954 54 46V55C54 56.1046 53.1046 57 52 57H34V81C34 82.1046 33.1046 83 32 83H20C18.8954 83 18 82.1046 18 81V20C18 18.8954 18.8954 18 20 18H59Z" fill="#F2F5F7"/>
+</g>
+</svg>
